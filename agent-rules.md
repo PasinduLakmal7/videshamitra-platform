@@ -4,7 +4,7 @@
 >
 > **Read this file first**, then [`docs/progress.md`](docs/progress.md), then the plan for the area you are changing.
 >
-> Not every section applies to every task. Apply the rules relevant to the files you touch; the progress-update rule in section 5 is always mandatory.
+> Not every section applies to every task. Apply the rules relevant to the files you touch; the progress-update rule in section 5 applies only when the run changes code.
 
 ---
 
@@ -83,9 +83,9 @@ If your task crosses a boundary, stop and ask, or coordinate an explicit handoff
 
 ---
 
-## 5. Mandatory progress update after every run
+## 5. Progress update when code changes
 
-After **every agent run**, update [`docs/progress.md`](docs/progress.md). This is not optional.
+Update [`docs/progress.md`](docs/progress.md) **only when the run changes code** (application code, migrations/SQL, event or API contracts, infrastructure or CI configuration, or tests). Pure analysis, documentation-only changes, and no-op runs do not require a progress entry.
 
 ### What to update
 
@@ -113,20 +113,18 @@ Update **only the relevant parts**:
 
 ### Run log format
 
-Add the newest entry at the top of the run log:
+For a code-changing run, add the newest entry at the top of the run log:
 
 ```markdown
 ### YYYY-MM-DD — <short scope>
 - **Agent/session:** <name or "coding agent">
 - **Scope:** <service/area, task IDs>
 - **Changed:** <files or features>
-- **Verified:** <tests/lint/manual checks; say "none" if no code changed>
+- **Verified:** <tests/lint/manual checks; say "none" if no checks were run>
 - **Decisions:** <only if applicable>
 - **Blocked:** <blocker or "none">
 - **Next:** <single next action>
 ```
-
-If the run made no file changes, still add a short entry saying so (analysis-only or no-op).
 
 ---
 
@@ -139,7 +137,7 @@ If the run made no file changes, still add a short entry saying so (analysis-onl
 - For frontend changes, run lint, build, and the relevant tests.
 - For docs-only changes, check links and fences, and state that no code tests were run.
 
-If you could not verify something, say so explicitly in the run log and final response.
+If you could not verify something, say so explicitly in the final response (and in the run log, if code changed).
 
 ---
 
@@ -164,7 +162,7 @@ If you could not verify something, say so explicitly in the run log and final re
 4. Make a short plan; confirm scope and owner.
 5. Implement the smallest correct change.
 6. Verify with tests/lint/build or a documented manual check.
-7. Update the relevant docs and `docs/progress.md`.
+7. Update the relevant docs; update `docs/progress.md` only if code changed.
 8. Report what changed, what was verified, and what is next.
 
 ---
@@ -176,5 +174,5 @@ A task is done only when:
 - The acceptance criteria in the owning plan are met.
 - Tests/lint/build pass, or the lack of verification is explicitly reported.
 - API/event/schema docs are updated if contracts changed.
-- `docs/progress.md` is updated with the run entry and affected status.
+- `docs/progress.md` is updated with the run entry and affected status if code changed.
 - No secrets, PII, or unrelated changes are included.

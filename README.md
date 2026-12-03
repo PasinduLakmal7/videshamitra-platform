@@ -139,4 +139,4 @@ The agent engine runs in `services/ai-service/` (planned, Person 2) on Gemini be
 
 Read [`agent-rules.md`](agent-rules.md) and [`docs/progress.md`](docs/progress.md) before making changes.
 
-Every run must update `docs/progress.md` with the relevant scope, changes, verification, decisions, blockers, and next action. Only update sections affected by the run; do not bulk-rewrite unrelated statuses.
+When a run changes code, update `docs/progress.md` with the relevant scope, changes, verification, decisions, blockers, and next action. Only update sections affected by the run; do not bulk-rewrite unrelated statuses. Analysis-only and documentation-only runs do not need a progress entry.

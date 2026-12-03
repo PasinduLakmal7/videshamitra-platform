@@ -1,11 +1,11 @@
 # Project Progress
 
-**Last updated:** 2026-11-27
+**Last updated:** 2026-12-03
 **Current phase:** M0–M4 core backend implemented and security-hardened; M5 admin portal pages in place; notification-service implemented; AI service, worker web and live-Supabase verification pending
 **Team:** 3 people — Person 1 platform/core/admin/infra, Person 2 AI (`ai-service`), Person 3 worker web + Flutter mobile + research
 **Mobile app:** Flutter, separate repository (docs/contracts only here)
 
-> This document is updated after **every agent run**. See [`agent-rules.md`](../agent-rules.md) for the mandatory update rules.
+> This document is updated when an agent run changes **code**. See [`agent-rules.md`](../agent-rules.md) for the update rules.
 >
 > Update only the sections relevant to the run. Do not bulk-rewrite unrelated statuses.
 
@@ -236,7 +236,7 @@
 
 ## Run log
 
-> Newest first. One entry per agent run. Keep it short.
+> Newest first. One entry per code-changing agent run. Keep it short.
 
 ### 2026-11-27 — Architecture diagrams document
 
@@ -344,7 +344,7 @@
 - **Scope:** repository documentation
 - **Changed:** added `agent-rules.md`; added `docs/progress.md`; linked progress/agent rules from `README.md`, `docs/core-api-plan.md`, `docs/work-division.md`, and `docs/person-1-plan.md`
 - **Verified:** markdown links resolve; fenced blocks balanced; no code tests run (docs-only)
-- **Decisions:** progress must be updated after every run; only affected sections are updated
+- **Decisions:** progress was updated after every run at the time (superseded: only code-changing runs update it); only affected sections are updated
 - **Blocked:** none
 - **Next:** `CORE-01` service restructure
 
@@ -362,7 +362,7 @@
 
 ## Progress update template
 
-Copy this into the run log after each run:
+Copy this into the run log after each code-changing run:
 
 ```markdown
 ### YYYY-MM-DD — <short scope>

@@ -6,7 +6,7 @@
 >
 > **Owner:** Person 1. **Public entry point:** Kong → `core-api`. No client talks to the other services directly.
 >
-> **Progress:** track execution in [`docs/progress.md`](progress.md). Update it after every run.
+> **Progress:** track execution in [`docs/progress.md`](progress.md). Update it after every code-changing run.
 
 ---
 
